@@ -3,7 +3,9 @@
 A personal Discord User App that converts text into regional indicator emojis. It runs as a
 Cloudflare Worker and handles Discord HTTP interactions.
 
-Example: `hello` becomes `🇭 🇪 🇱 🇱 🇴`.
+# Demo
+
+![Demo](docs/demo.gif)
 
 ## Requirements
 

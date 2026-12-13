@@ -1,0 +1,6 @@
+# For `wrangler dev` only.
+#
+# Non-secret values have sensible defaults in src/config.js, so you only need
+# to mirror overrides here if you change them in .env and want the local
+# Worker to see the same thing.
+DISCORD_PUBLIC_KEY=<your_application_public_key>

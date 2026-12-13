@@ -1,0 +1,8 @@
+# The Worker has one entry point and one job.
+name = "emojify"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# nodejs_compat gives the Worker a `process.env`, which is how src/config.js
+# reads the values you put in .env (or in Worker vars/secrets).
+compatibility_flags = ["nodejs_compat"]

@@ -1,0 +1,33 @@
+{
+  "name": "emojify",
+  "version": "1.0.0",
+  "description": "My personal Discord User App to convert text into regional indicator emojis (I felt like it)",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:commands": "node src/deploy-command.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "LivingToBeATree",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "discord-interactions": "^4.4.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "wrangler": "^4.173.1"
+  }
+}

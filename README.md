@@ -108,4 +108,4 @@ add a `[vars]` block to `wrangler.toml`.
 
 ## License
 
-[LICENSE]
+[LICENSE](LICENSE)

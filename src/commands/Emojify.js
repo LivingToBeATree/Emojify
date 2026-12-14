@@ -1,6 +1,6 @@
 import { InteractionResponseType } from 'discord-interactions';
 import { config } from '../config.js';
-import { toEmojiText } from '../utils/converter.js';
+import { toEmojiText } from '../utils/Converter.js';
 import { validateEmojifyInput } from '../utils/Validator.js';
 import { logger } from '../logs/Logger.js';
 

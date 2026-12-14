@@ -3,10 +3,7 @@ import { config } from '../config.js';
 /**
  * As the name suggest, Converts.
  *
- * It's a no-brainer. The only plot twist: Discord renders standard emoji as
- * actual Unicode characters, not `:regional_indicator_a:` tokens. Those tokens
- * show up as plain text in bot messages. So `unicode` is the default style;
- * `shortcode` is still available if you're feeling nostalgic.
+ * It's a no-brainer.
  */
 const REGIONAL_INDICATOR_A = 0x1f1e6; // 🇦
 const KEYCAP_SUFFIX = '\uFE0F\u20E3'; // turns "1" into 1️⃣

@@ -3,9 +3,19 @@
 A personal Discord User App that converts text into regional indicator emojis. It runs as a
 Cloudflare Worker and handles Discord HTTP interactions.
 
+# DISCLAIMER
+
+If you integrate the app to your own discord as a plugin, then you're using my bot.
+So don't be surprise if what pops up are "Tree's Son", cuz it is my son.
+Don't use my son in a derogatory way.
+
+![pic](docs/my_son_pic.png)
+
 # Demo
 
 ![Demo](docs/demo.gif)
+
+##### this still uses the old name and pfp. I'm too lazy to edit it out
 
 ## Requirements
 
